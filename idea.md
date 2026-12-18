@@ -1,0 +1,6 @@
+Problem: Tabletop RPG Game Masters spend 5-10 hours prepping each session—mapping plots, stat-blocking NPCs, designing encounters, and writing session recaps—and beginners often freeze at a blank page or paste one-line prompts into AI chatbots that return bland, inconsistent content they cannot use at the table.
+Who: New and part-time tabletop RPG Game Masters (D&D, Pathfinder, and indie systems) who run games for friends and want AI help without paying for subscriptions.
+Today: They cobble together prep from memory, random tables, and generic AI chats; the results are forgettable, mechanics get ignored, and sensitive table issues (consent, representation, copyrighted monsters) go unaddressed because there is no plain-English beginner guide written for GMs.
+Alternatives: (1) Generic AI prompt lists—tons of one-liners but no step-by-step GM workflow, no printable sheets, and no ethics guidance. (2) Paid AI TTRPG tools (e.g., LitRPG Adventures Workshop, KRPG.ai)—subscription-only, cloud-based, and built for output volume rather than beginner education.
+Why this wins: A free, local-first beginner manual in Markdown plus a static HTML site, with step-by-step prompts, printable prep sheets, ethical guardrails, and offline tests—no subscription, no account, no cost.
+VERDICT: BUILD
