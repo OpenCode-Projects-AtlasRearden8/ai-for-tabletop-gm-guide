@@ -1,0 +1,30 @@
+{
+  "name": "ai-for-tabletop-gm-guide",
+  "version": "1.0.0",
+  "description": "Free beginner manual for TTRPG Game Masters using AI to generate plots, NPCs, encounters, session summaries, and world-building prompts. Includes printable prep sheets and ethical guardrails.",
+  "type": "module",
+  "main": "tests/index.test.js",
+  "scripts": {
+    "test": "node --test tests/index.test.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/opencode-lab/ai-for-tabletop-gm-guide.git"
+  },
+  "keywords": [
+    "ttrpg",
+    "game master",
+    "AI",
+    "beginner manual",
+    "TTRPG",
+    "D&D",
+    "plots",
+    "NPCs",
+    "encounters",
+    "session summaries",
+    "world-building",
+    "printable prep sheets",
+    "ethical guardrails"
+  ]
+}
